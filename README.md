@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ProkerIn: Monitoring Program Kerja Ormawa
 
 HTML5, CSS3, JavaScript, Bootstrap 5.3 dan Bootstrap Icons (CDN). Tanpa build tool, siap untuk GitHub Pages/Netlify.
@@ -29,3 +30,6 @@ Kritik dan saran LPJ hanya terlihat oleh Super Admin dan ormawa pemilik.
 ## Mode demo
 Jika `PROKERIN_API` masih `GANTI_DENGAN_URL_WEB_APP`, situs memakai data contoh (disimpan di sesi browser).
 Akun demo: `admin`/`admin123`, `kemahasiswaan`/`kem123`, `ormawa`/`ormawa123` (bukan akun asli).
+=======
+# ProkerIn
+>>>>>>> 0258e697b90e2032c15556351ca5f51b4ca81159
